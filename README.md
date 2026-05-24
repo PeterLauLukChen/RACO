@@ -1,4 +1,4 @@
-# [ICML 2026 Spotlight] Reward-free Alignment for Conflicting Objectives
+# [ICML 2026 Oral] Reward-free Alignment for Conflicting Objectives
 
 RACO is a **reward-free alignment fine-tuning method for multi-objective preference optimization**.
 
